@@ -7,6 +7,9 @@ dist/
 build/
 out/
 
+# Runtime data (SQLite)
+data/
+
 # Environment files
 .env
 .env.local

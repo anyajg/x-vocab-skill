@@ -1,0 +1,38 @@
+{
+  "code": 200,
+  "results": [
+    {
+      "type": "status",
+      "id": "1001",
+      "text": "Every abstraction is leaky to some degree. The leaky abstraction problem shows up in every layer of modern AI stacks.",
+      "created_timestamp": 1730000000,
+      "created_at": "Thu Oct 27 09:33:20 +0000 2025",
+      "url": "https://x.com/karpathy/status/1001",
+      "author": { "screen_name": "karpathy", "name": "Andrej Karpathy" },
+      "reposted_by": null,
+      "replying_to": null,
+      "quote": null
+    },
+    {
+      "type": "status",
+      "id": "1002",
+      "text": "A mean pooling layer can be surprisingly effective. We used a simple mean over the token embeddings instead of attention.",
+      "created_timestamp": 1730000600,
+      "created_at": "Thu Oct 27 09:43:20 +0000 2025",
+      "url": "https://x.com/karpathy/status/1002",
+      "author": { "screen_name": "karpathy", "name": "Andrej Karpathy" },
+      "reposted_by": null,
+      "replying_to": null,
+      "quote": null
+    },
+    {
+      "type": "status",
+      "id": "1003",
+      "text": "This is a reply by someone else and must be filtered out by author.",
+      "created_timestamp": 1730000900,
+      "url": "https://x.com/someone/status/1003",
+      "author": { "screen_name": "someone" }
+    }
+  ],
+  "cursor": { "top": "prev", "bottom": "next" }
+}

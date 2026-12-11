@@ -1,0 +1,6 @@
+{
+  "word": "leaky",
+  "meaning": "抽象泄漏：抽象未屏蔽其内部实现细节，导致使用者不得不依赖这些细节。日常义为“漏水的”。",
+  "collocations": ["leaky abstraction", "leaky bucket", "memory leak"],
+  "example": "Every abstraction is leaky to some degree."
+}

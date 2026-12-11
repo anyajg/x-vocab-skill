@@ -1,0 +1,30 @@
+# Compose automatically reads .env from this directory for variable interpolation.
+# Without .env it starts in safe mock mode; copy .env.example to .env for real credentials.
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3000}:3000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      PORT: "${PORT:-3000}"
+      LOG_LEVEL: "${LOG_LEVEL:-info}"
+      DATABASE_PATH: /app/data/vocab.sqlite
+      FEISHU_APP_ID: "${FEISHU_APP_ID:-}"
+      FEISHU_APP_SECRET: "${FEISHU_APP_SECRET:-}"
+      FEISHU_ENCRYPT_KEY: "${FEISHU_ENCRYPT_KEY:-}"
+      FEISHU_VERIFICATION_TOKEN: "${FEISHU_VERIFICATION_TOKEN:-}"
+      FEISHU_MOCK: "${FEISHU_MOCK:-true}"
+      LLM_BASE_URL: "${LLM_BASE_URL:-https://api.openai.com/v1}"
+      LLM_API_KEY: "${LLM_API_KEY:-}"
+      LLM_MODEL: "${LLM_MODEL:-gpt-4o-mini}"
+      LLM_TIMEOUT_MS: "${LLM_TIMEOUT_MS:-30000}"
+      LLM_MOCK: "${LLM_MOCK:-true}"
+      FX_ACCOUNTS: "${FX_ACCOUNTS:-}"
+      FX_USER_AGENT: "${FX_USER_AGENT:-x-vocab-skill/1.0}"
+      FX_MAX_PAGES: "${FX_MAX_PAGES:-3}"
+      FX_MOCK_FILE: "${FX_MOCK_FILE:-}"
+      FETCH_CRON: "${FETCH_CRON:-0 */6 * * *}"
+      WORDS_PER_TWEET: "${WORDS_PER_TWEET:-2}"
